@@ -13,6 +13,7 @@ public class LoanProvide {
         } else if (loan instanceof PersonalLoan) {
             PersonalLoan personal=(PersonalLoan) loan;
             personal.applyLoan();
+            personal.applyLoan(1678048);
         }
 
     }

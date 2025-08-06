@@ -22,6 +22,10 @@ public class HomeLoan extends Loan{
         super.printDetails();
         System.out.println("Property Address: " + propertyAddress);
     }
-
-
+    public void applyLoan() {
+        System.out.println("Home Loan applied.");
+    }
+    public void applyLoan(double premium) {
+        System.out.println("Home Loan applied with premium: " + premium);
+    }
 }
